@@ -1,0 +1,11 @@
+{
+  "name": "backend",
+  "targets": {
+    "serve": {
+      "command": "./gradlew bootRun",
+      "options": {
+        "cwd": "backend"
+      }
+    }
+  }
+}

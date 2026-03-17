@@ -1,0 +1,45 @@
+{
+  "name": "frontend",
+  "projectType": "application",
+  "sourceRoot": "frontend/src",
+  "targets": {
+    "build": {
+      "command": "npm run build",
+      "options": {
+        "cwd": "frontend"
+      },
+      "cache": true,
+      "inputs": ["{projectRoot}/src/**", "{projectRoot}/angular.json", "{projectRoot}/tsconfig*.json"],
+      "outputs": ["{projectRoot}/dist"]
+    },
+    "serve": {
+      "command": "npm start",
+      "options": {
+        "cwd": "frontend"
+      }
+    },
+    "test": {
+      "command": "npm test",
+      "options": {
+        "cwd": "frontend"
+      },
+      "cache": true,
+      "inputs": ["{projectRoot}/src/**", "{projectRoot}/tsconfig*.json"]
+    },
+    "lint": {
+      "command": "npm run lint",
+      "options": {
+        "cwd": "frontend"
+      },
+      "cache": true,
+      "inputs": ["{projectRoot}/src/**", "{projectRoot}/eslint.config.js"]
+    },
+    "format:check": {
+      "command": "npm run format:check",
+      "options": {
+        "cwd": "frontend"
+      },
+      "cache": true
+    }
+  }
+}

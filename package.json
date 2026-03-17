@@ -1,0 +1,14 @@
+{
+  "name": "java-angular-template",
+  "private": true,
+  "scripts": {
+    "dev": "nx run-many -t serve",
+    "build": "nx run-many -t build",
+    "test": "nx run-many -t test",
+    "lint": "nx run-many -t lint"
+  },
+  "devDependencies": {
+    "nx": "^22.5.4",
+    "@nx/gradle": "^22.5.4"
+  }
+}
